@@ -3,7 +3,7 @@ replicaCount: 2
 
 image:
   repository: 006635110692.dkr.ecr.us-east-1.amazonaws.com/jenkins-cicd-project
-  tag: "10"
+  tag: "2-7d2b7a5"
   pullPolicy: IfNotPresent
 
 service:
